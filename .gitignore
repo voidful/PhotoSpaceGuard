@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Xcode user and build state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+build/
+Build/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Swift Package Manager / local tooling
+.build/
+.swiftpm/
+.packages/
+
+# Signing material and release exports
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.certSigningRequest
+*.xcarchive
+*.ipa
+ExportOptions.plist
+
+# Generated App Store upload bundles
+AppStore/UploadScreenshots/
+*.zip
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
