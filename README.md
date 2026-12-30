@@ -10,6 +10,8 @@ uploaded by the default app flow.
 
 ![PhotoSpaceGuard screenshots](AppStore/Screenshots/iPhone-6.7/preview-contact-sheet.jpg)
 
+[Documentation](docs) · [Contributing](CONTRIBUTING.md)
+
 ## Highlights
 
 - Local-first scan pipeline for Photos metadata, thumbnails, feature prints,
